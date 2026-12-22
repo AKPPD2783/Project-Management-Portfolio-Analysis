@@ -123,6 +123,7 @@ DIVIDE(
     [Task count],
     0
 )
+
 Calculates the percentage of tasks that have reached 100% completion.
 
 ### Duration-Weighted Progress
@@ -135,6 +136,7 @@ DIVIDE(
     [Planned days],
     0
 )
+
 Gives longer-duration tasks greater influence on overall progress.
 
 ### Date Conflict Detection
@@ -145,4 +147,5 @@ COUNTROWS(
         Tasks[End Date] < Tasks[Start Date]
     )
 ) + 0
+
 Identifies records containing inconsistent scheduling information.
