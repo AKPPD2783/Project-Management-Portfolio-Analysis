@@ -149,3 +149,16 @@ COUNTROWS(
 ) + 0
 
 Identifies records containing inconsistent scheduling information.
+
+### Connect with me!!
+
+[LinkedIn](https://www.linkedin.com/in/andre-king-mfa-19b397104)
+
+[GitHub](https://github.com/AKPPD2783)
+
+[Email](mailto:dwayne10000@gmail.com)
+
+---
+
+If you found this project interesting, feel free to explore my other data analytics projects!
+
